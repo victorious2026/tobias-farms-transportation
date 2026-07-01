@@ -1,0 +1,402 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Tobias Farms Transportation — family-owned refrigerated carrier based in Ashland, Ohio. Hiring CDL-A drivers. Southeast and eastern U.S. reefer lanes." />
+  <meta name="theme-color" content="#081628" />
+  <title>Tobias Farms Transportation | Reefer Carrier — Ashland, OH</title>
+
+  <!-- Favicon -->
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23081628'/%3E%3Ccircle cx='16' cy='16' r='7' fill='%23f97316'/%3E%3C/svg%3E" />
+
+  <!-- Social / Open Graph — swap og:image to the full https URL after the domain is live -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Tobias Farms Transportation — Reefer Carrier Hiring CDL-A Drivers" />
+  <meta property="og:description" content="Family-owned refrigerated carrier out of Ashland, Ohio. Strong percentage pay, weekly deposit, newer and classic trucks. Now hiring CDL-A drivers." />
+  <meta property="og:image" content="./images/hero-truck.png" />
+  <meta name="twitter:card" content="summary_large_image" />
+
+  <!-- Structured data for search + AI discovery -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "LocalBusiness",
+    "name": "Tobias Farms Transportation",
+    "description": "Family-owned refrigerated (reefer) trucking carrier based in Ashland, Ohio, hauling temperature-controlled freight across the eastern United States. Now hiring CDL-A drivers.",
+    "telephone": "+1-567-203-1932",
+    "email": "rtobias@frontier.com",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "1013 Township Rd. 984",
+      "addressLocality": "Ashland",
+      "addressRegion": "OH",
+      "postalCode": "44805",
+      "addressCountry": "US"
+    },
+    "areaServed": "Eastern United States"
+  }
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800;900&display=swap" rel="stylesheet" />
+  <style>
+    *,*::before,*::after{margin:0;padding:0;box-sizing:border-box}
+    html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+    body{font-family:'Inter',system-ui,sans-serif;color:#1a1a1a;line-height:1.5}
+    img{max-width:100%;display:block}
+    a{color:inherit}
+    :root{
+      --navy:#0d1f3c;--navy-dark:#081628;--orange:#f97316;--orange-dark:#ea6c0a;
+      --light:#f8f9fb;--gray:#6b7280;--border:#e5e7eb;
+    }
+    header{position:sticky;top:0;z-index:100;background:var(--navy-dark);padding:0 1.25rem;display:flex;align-items:center;justify-content:space-between;height:64px;box-shadow:0 2px 16px rgba(0,0,0,.4)}
+    .logo{color:#fff;font-size:1rem;font-weight:900;letter-spacing:-.3px;line-height:1.2}
+    .logo span{color:var(--orange)}
+    nav{display:flex;gap:1.5rem}
+    nav a{color:rgba(255,255,255,.8);text-decoration:none;font-size:.85rem;font-weight:600;transition:color .2s;white-space:nowrap}
+    nav a:hover{color:var(--orange)}
+    .header-right{display:flex;align-items:center;gap:1rem;flex-shrink:0}
+    .header-phone{color:#fff;font-weight:700;font-size:.95rem;text-decoration:none;white-space:nowrap}
+    .btn-nav{background:var(--orange);color:#fff;padding:.5rem 1.1rem;border-radius:6px;text-decoration:none;font-weight:700;font-size:.85rem;white-space:nowrap;transition:background .2s}
+    .btn-nav:hover{background:var(--orange-dark)}
+    .hero{background:linear-gradient(135deg,var(--navy-dark) 0%,var(--navy) 60%,#1a3a6b 100%);min-height:85vh;display:flex;align-items:center;padding:4rem 1.25rem;position:relative;overflow:hidden}
+    .hero::before{content:'';position:absolute;inset:0;background:radial-gradient(ellipse at 78% 50%,rgba(249,115,22,.08) 0%,transparent 55%);pointer-events:none}
+    .hero-inner{max-width:1200px;margin:0 auto;width:100%;display:flex;align-items:center;gap:2.5rem;position:relative;z-index:1}
+    .hero-text{flex:0 0 50%;min-width:0}
+    .hero-badge{display:inline-block;background:rgba(249,115,22,.15);border:1px solid rgba(249,115,22,.4);color:var(--orange);padding:.35rem .9rem;border-radius:100px;font-size:.72rem;font-weight:700;letter-spacing:.07em;text-transform:uppercase;margin-bottom:1.25rem}
+    .hero h1{color:#fff;font-size:clamp(2rem,4.5vw,3.8rem);font-weight:900;line-height:1.08;margin-bottom:1.25rem}
+    .hero h1 span{color:var(--orange)}
+    .hero-desc{color:rgba(255,255,255,.75);font-size:clamp(.95rem,1.5vw,1.05rem);line-height:1.75;margin-bottom:2rem}
+    .hero-cta{display:flex;gap:1rem;align-items:center;flex-wrap:wrap}
+    .btn-primary{background:var(--orange);color:#fff;padding:.9rem 1.8rem;border-radius:8px;text-decoration:none;font-weight:800;font-size:1rem;display:inline-flex;align-items:center;gap:.4rem;box-shadow:0 4px 20px rgba(249,115,22,.35);transition:all .2s;-webkit-tap-highlight-color:transparent}
+    .btn-primary:hover{background:var(--orange-dark);transform:translateY(-2px)}
+    .btn-outline{border:2px solid rgba(255,255,255,.4);color:#fff;padding:.8rem 1.5rem;border-radius:8px;text-decoration:none;font-weight:700;font-size:.95rem;display:inline-flex;align-items:center;gap:.4rem;transition:all .2s;-webkit-tap-highlight-color:transparent}
+    .btn-outline:hover{border-color:#fff;background:rgba(255,255,255,.08)}
+    .hero-pills{display:flex;gap:.6rem;margin-top:2rem;flex-wrap:wrap}
+    .pill{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.15);color:rgba(255,255,255,.82);padding:.4rem .85rem;border-radius:100px;font-size:.75rem;font-weight:600}
+    .hero-truck-wrap{flex:1;min-width:0;position:relative;display:flex;align-items:center;justify-content:center}
+    .hero-truck-img{width:100%;max-width:600px;height:auto;object-fit:contain;display:block;filter:drop-shadow(0 20px 40px rgba(0,0,0,.5))}
+    .section{padding:4.5rem 1.25rem}
+    .container{max-width:1100px;margin:0 auto}
+    .bg-white{background:#fff}.bg-light{background:var(--light)}
+    .section-label{color:var(--orange);font-size:.72rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;margin-bottom:.6rem}
+    .section-title{font-size:clamp(1.7rem,3vw,2.5rem);font-weight:800;color:var(--navy-dark);line-height:1.18;margin-bottom:.9rem}
+    .section-sub{color:var(--gray);font-size:1rem;line-height:1.75;max-width:600px;margin-bottom:2.5rem}
+    .grid-3{display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:1.25rem}
+    .card{background:#fff;border-radius:12px;padding:1.75rem;border:1px solid var(--border);position:relative;overflow:hidden;transition:transform .2s,box-shadow .2s}
+    .card::before{content:'';position:absolute;top:0;left:0;right:0;height:3px;background:var(--orange);transform:scaleX(0);transition:transform .3s}
+    .card:hover{transform:translateY(-4px);box-shadow:0 12px 28px rgba(0,0,0,.08)}
+    .card:hover::before{transform:scaleX(1)}
+    .card-icon{width:48px;height:48px;background:rgba(249,115,22,.1);border-radius:10px;display:flex;align-items:center;justify-content:center;font-size:1.4rem;margin-bottom:1.1rem}
+    .card h3{font-size:.95rem;font-weight:700;color:var(--navy-dark);margin-bottom:.45rem}
+    .card p{color:var(--gray);font-size:.88rem;line-height:1.65}
+    .about-grid{display:grid;grid-template-columns:1fr 1fr;gap:3.5rem;align-items:center}
+    .about-stats{display:grid;grid-template-columns:1fr 1fr;gap:1rem}
+    .stat-box{background:var(--light);border-radius:12px;padding:1.75rem;text-align:center;border:1px solid var(--border)}
+    .stat-box.dark{background:var(--navy-dark);grid-column:span 2}
+    .stat-val{font-size:1.6rem;font-weight:900;color:var(--navy-dark)}
+    .stat-val span{color:var(--orange)}
+    .stat-box.dark .stat-val{color:#fff;font-size:1.3rem}
+    .stat-lbl{color:var(--gray);font-size:.78rem;font-weight:600;text-transform:uppercase;letter-spacing:.06em;margin-top:.35rem}
+    .stat-box.dark .stat-lbl{color:rgba(255,255,255,.5)}
+    .about-body p{color:var(--gray);font-size:1rem;line-height:1.8;margin-bottom:1.1rem}
+    .about-body p:last-child{margin-bottom:0}
+    .fleet-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:1.25rem}
+    .fleet-photo{border-radius:12px;overflow:hidden;border:1px solid var(--border);background:#e5e7eb;aspect-ratio:4/3}
+    .fleet-photo img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .3s}
+    .fleet-photo:hover img{transform:scale(1.03)}
+    .shippers-layout{display:grid;grid-template-columns:1fr 1fr;gap:3.5rem;align-items:start}
+    .check-list{list-style:none;margin-top:1.25rem}
+    .check-list li{display:flex;align-items:flex-start;gap:.9rem;padding:.85rem 0;border-bottom:1px solid var(--border);color:#374151;font-size:.93rem;line-height:1.5}
+    .check-list li:last-child{border-bottom:none}
+    .chk{width:22px;height:22px;background:var(--orange);border-radius:50%;display:flex;align-items:center;justify-content:center;flex-shrink:0;margin-top:1px;color:#fff;font-size:.65rem;font-weight:700}
+    .dark-cta{background:var(--navy-dark);border-radius:14px;padding:2.25rem;color:#fff;text-align:center}
+    .dark-cta h3{font-size:1.3rem;font-weight:800;margin-bottom:.85rem}
+    .dark-cta p{color:rgba(255,255,255,.72);font-size:.92rem;line-height:1.7;margin-bottom:1.75rem}
+    .req-layout{display:grid;grid-template-columns:1fr 1fr;gap:3.5rem;align-items:start}
+    .req-list{list-style:none}
+    .req-list li{display:flex;align-items:flex-start;gap:.9rem;padding:.85rem 0;border-bottom:1px solid var(--border);color:#374151;font-size:.93rem;line-height:1.5}
+    .req-list li:last-child{border-bottom:none}
+    .apply-box{background:var(--navy-dark);border-radius:14px;padding:2.25rem;color:#fff}
+    .apply-box h3{font-size:1.15rem;font-weight:800;color:var(--orange);margin-bottom:.85rem}
+    .apply-box p{color:rgba(255,255,255,.75);font-size:.92rem;line-height:1.7;margin-bottom:1.25rem}
+    .note-box{margin-top:1.25rem;background:#fff8f5;border:1px solid #fde8d4;border-radius:10px;padding:1.25rem}
+    .note-box strong{color:#c2410c;display:block;margin-bottom:.35rem;font-size:.92rem}
+    .note-box p{color:var(--gray);font-size:.87rem;line-height:1.6}
+    .pay-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:1.25rem;margin-bottom:1.25rem}
+    .pay-card{background:#fff;border-radius:12px;padding:1.75rem;text-align:center;border:1px solid var(--border)}
+    .pay-card.featured{background:var(--navy-dark);border-color:var(--navy-dark)}
+    .pay-amt{font-size:1.9rem;font-weight:900;color:var(--navy-dark);line-height:1;margin-bottom:.15rem}
+    .pay-amt span{color:var(--orange)}
+    .pay-card.featured .pay-amt{color:#fff}
+    .pay-unit{color:var(--gray);font-size:.72rem;font-weight:700;text-transform:uppercase;letter-spacing:.06em;margin-bottom:.65rem}
+    .pay-card.featured .pay-unit{color:rgba(255,255,255,.5)}
+    .pay-lbl{font-size:.88rem;font-weight:700;color:var(--navy-dark)}
+    .pay-card.featured .pay-lbl{color:rgba(255,255,255,.82)}
+    .extras{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:.9rem}
+    .extra{background:#fff;border-radius:9px;padding:1.1rem 1.25rem;display:flex;align-items:center;gap:.85rem;border:1px solid var(--border)}
+    .extra-icon{font-size:1.3rem;flex-shrink:0}
+    .extra-text{font-size:.87rem;font-weight:600;color:var(--navy-dark)}
+    .disclaimer{margin-top:1.25rem;font-size:.75rem;color:#9ca3af}
+    .contact-wrap{background:var(--navy-dark);padding:4.5rem 1.25rem}
+    .contact-layout{display:grid;grid-template-columns:1fr 1fr;gap:3.5rem;align-items:start;max-width:1100px;margin:0 auto}
+    .contact-section-label{color:var(--orange);font-size:.72rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;margin-bottom:.6rem}
+    .contact-title{font-size:clamp(1.7rem,3vw,2.4rem);font-weight:800;color:#fff;line-height:1.18;margin-bottom:.9rem}
+    .contact-sub{color:rgba(255,255,255,.6);font-size:1rem;line-height:1.75;margin-bottom:2rem}
+    .contact-item{display:flex;align-items:flex-start;gap:1.1rem;margin-bottom:1.75rem}
+    .contact-icon{width:44px;height:44px;background:rgba(249,115,22,.15);border-radius:9px;display:flex;align-items:center;justify-content:center;font-size:1.2rem;flex-shrink:0}
+    .contact-lbl{color:rgba(255,255,255,.45);font-size:.68rem;font-weight:700;text-transform:uppercase;letter-spacing:.09em;margin-bottom:.2rem}
+    .contact-val{color:#fff;font-size:.97rem;font-weight:600;text-decoration:none;display:block}
+    .contact-val:hover{color:var(--orange)}
+    .cta-box{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.1);border-radius:14px;padding:2.25rem;text-align:center}
+    .cta-box h3{color:#fff;font-size:1.4rem;font-weight:800;margin-bottom:.7rem}
+    .cta-box p{color:rgba(255,255,255,.62);font-size:.92rem;line-height:1.65;margin-bottom:1.75rem}
+    .btn-large{background:var(--orange);color:#fff;padding:1rem 2rem;border-radius:8px;text-decoration:none;font-weight:800;font-size:1.05rem;display:block;text-align:center;width:100%;box-shadow:0 4px 20px rgba(249,115,22,.35);transition:all .2s}
+    .btn-large:hover{background:var(--orange-dark);transform:translateY(-2px)}
+    .cta-note{color:rgba(255,255,255,.32);font-size:.75rem;margin-top:.9rem}
+    footer{background:#050e1d;padding:1.25rem;text-align:center}
+    footer p{color:rgba(255,255,255,.3);font-size:.78rem}
+    footer a{color:rgba(255,255,255,.3);text-decoration:none}
+    @media(max-width:900px){
+      .about-grid,.shippers-layout,.req-layout,.contact-layout{grid-template-columns:1fr;gap:2rem}
+      .hero-inner{flex-direction:column;gap:0}
+      .hero-text{flex:none;width:100%}
+    }
+    @media(max-width:640px){
+      .wrap{padding:0 18px}
+      header{padding:0 1rem;height:60px}
+      .logo{font-size:.88rem}
+      nav,.header-phone{display:none}
+      .btn-nav{padding:.5rem 1rem;font-size:.82rem}
+      .hero{min-height:auto;padding:2.5rem 1rem 3rem}
+      .hero-inner{flex-direction:column;gap:2rem;align-items:flex-start}
+      .hero-text{width:100%}
+      .hero h1{font-size:2.1rem}
+      .btn-primary,.btn-outline{padding:.85rem 1.4rem;font-size:.92rem;width:100%;justify-content:center}
+      .pill{font-size:.7rem;padding:.35rem .75rem}
+      .hero-truck-wrap{display:flex;width:100%;justify-content:center}
+      .hero-truck-img{max-width:100%}
+      .section{padding:3rem 1rem}
+      .section-title{font-size:1.65rem}
+      .grid-3{grid-template-columns:1fr}
+      .about-stats{grid-template-columns:1fr 1fr}
+      .pay-grid{grid-template-columns:1fr}
+      .extras{grid-template-columns:1fr 1fr}
+      .fleet-grid{grid-template-columns:1fr}
+      .contact-wrap{padding:3rem 1rem}
+    }
+    @media(max-width:400px){.extras{grid-template-columns:1fr}.about-stats{grid-template-columns:1fr}.stat-box.dark{grid-column:span 1}}
+  </style>
+</head>
+<body>
+
+<header>
+  <div class="logo">TOBIAS FARMS <span>TRANSPORTATION</span></div>
+  <nav>
+    <a href="#services">Services</a>
+    <a href="#shippers">Shippers &amp; Brokers</a>
+    <a href="#drivers">Drive With Us</a>
+    <a href="#contact">Contact</a>
+  </nav>
+  <div class="header-right">
+    <a href="tel:5672031932" class="header-phone">(567) 203-1932</a>
+    <a href="https://Safety1st.ourdqf.com/Tobias-farms/apply" target="_blank" rel="noopener" class="btn-nav">APPLY NOW</a>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="hero-inner">
+    <div class="hero-text">
+      <div class="hero-badge">&#x1F69B; Family-Owned Reefer Carrier — Ashland, OH</div>
+      <h1>Tobias Farms<br><span>Transportation</span></h1>
+      <p class="hero-desc">A small, family-owned refrigerated carrier out of rural Ashland, Ohio. We run hard, keep our equipment sharp, and treat every load like it matters — because to us, it does.</p>
+      <div class="hero-cta">
+        <a href="https://Safety1st.ourdqf.com/Tobias-farms/apply" target="_blank" rel="noopener" class="btn-primary">&#x1F4E6; Apply to Drive</a>
+        <a href="#shippers" class="btn-outline">&#x1F69A; For Shippers</a>
+      </div>
+      <div class="hero-pills">
+        <span class="pill">&#x2744;&#xFE0F; Reefer Specialist</span>
+        <span class="pill">&#x1F5FA;&#xFE0F; East of the Mississippi</span>
+        <span class="pill">&#x1F3E0; Rural Ashland, OH</span>
+        <span class="pill">&#x1F91D; Family Owned</span>
+      </div>
+    </div>
+    <div class="hero-truck-wrap">
+      <img src="./images/hero-truck.png" alt="Tobias Farms Transportation truck 067" width="600" height="450" loading="eager" />
+    </div>
+  </div>
+</section>
+
+<section class="section bg-white" id="about">
+  <div class="container">
+    <div class="about-grid">
+      <div class="about-body">
+        <div class="section-label">Who We Are</div>
+        <h2 class="section-title">A Real Family Business,<br>Not a Corporate Carrier</h2>
+        <p>We're based out on Township Road 984 in rural Ashland County, Ohio — and that's intentional. We built this company the way we live: straightforward, hardworking, and honest. No corporate layers, no call centers, no runaround.</p>
+        <p>We specialize in temperature-controlled freight, running a well-maintained mix of newer and classic trucks — Freightliners and Kenworths — with reefer trailers across the eastern half of the country. Our lanes run heavily through the Southeast — Ohio, the Carolinas, Florida, and sometimes Texas. We're always opening new lanes, but the focus stays the same: keep the freight cold, keep our drivers moving, and keep our word.</p>
+        <p>When you call us, you get a real person. When something comes up, we handle it. That's just how we do things.</p>
+      </div>
+      <div class="about-stats">
+        <div class="stat-box"><div class="stat-val">Family<span>.</span></div><div class="stat-lbl">Owned &amp; Operated</div></div>
+        <div class="stat-box"><div class="stat-val">Ashland<span>, OH</span></div><div class="stat-lbl">Home Base</div></div>
+        <div class="stat-box dark"><div class="stat-val">Southeast &amp; Eastern U.S. <span>Lanes</span></div><div class="stat-lbl">Ohio · Carolinas · Florida · Texas &amp; More</div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section bg-light" id="fleet">
+  <div class="container">
+    <div class="section-label">Our Equipment</div>
+    <h2 class="section-title">Our Fleet</h2>
+    <p class="section-sub">A mix of newer and classic trucks — Freightliners and Kenworths — pulling refrigerated trailers, kept clean, maintained, and ready to roll. This is the equipment our drivers run every day.</p>
+    <div class="fleet-grid">
+      <div class="fleet-photo"><img src="./images/truck1.jpg" alt="Tobias Farms Freightliner truck 1" width="600" height="450" loading="lazy" /></div>
+      <div class="fleet-photo"><img src="./images/truck2.jpg" alt="Tobias Farms Freightliner truck 2" width="600" height="450" loading="lazy" /></div>
+      <div class="fleet-photo"><img src="./images/truck3.jpg" alt="Tobias Farms Freightliner truck 3" width="600" height="450" loading="lazy" /></div>
+    </div>
+  </div>
+</section>
+
+<section class="section bg-white" id="services">
+  <div class="container">
+    <div class="section-label">What We Do</div>
+    <h2 class="section-title">Refrigerated Hauling.<br>Done Right.</h2>
+    <p class="section-sub">We run reefer — that's our specialty. Temperature-controlled freight across the eastern U.S., handled by experienced drivers who know what's at stake with a cold load.</p>
+    <div class="grid-3">
+      <div class="card"><div class="card-icon">&#x2744;&#xFE0F;</div><h3>Refrigerated Freight — Our Specialty</h3><p>Every trailer we run is a reefer. We haul temperature-sensitive loads and treat every one with the care it deserves — from pickup to delivery.</p></div>
+      <div class="card"><div class="card-icon">&#x1F5FA;&#xFE0F;</div><h3>Southeast &amp; Eastern U.S. Lanes</h3><p>We run heavily through the Southeast — Ohio to the Carolinas, Georgia, Florida, and sometimes Texas. Always growing, always reliable.</p></div>
+      <div class="card"><div class="card-icon">&#x1F69A;</div><h3>Newer &amp; Classic Truck Fleet</h3><p>Our trucks are a mix of newer and classic Freightliners and Kenworths, kept clean and mechanically sound. Good equipment matters to our drivers and to our shippers.</p></div>
+      <div class="card"><div class="card-icon">&#x1F321;&#xFE0F;</div><h3>Temperature-Controlled Expertise</h3><p>Our drivers understand cold chain requirements. Food, produce, perishables — we make sure it arrives in the same condition it left in.</p></div>
+      <div class="card"><div class="card-icon">&#x1F6E1;&#xFE0F;</div><h3>DOT Compliant &amp; Safety Focused</h3><p>We run a clean, compliant operation. Safety protects our drivers, your freight, and everyone else on the road.</p></div>
+      <div class="card"><div class="card-icon">&#x1F91D;</div><h3>You Deal With Real People</h3><p>Call us and get someone who knows the loads, knows the drivers, and can give you a straight answer. No phone trees, no holding.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="section bg-light" id="shippers">
+  <div class="container">
+    <div class="shippers-layout">
+      <div>
+        <div class="section-label">Shippers &amp; Brokers</div>
+        <h2 class="section-title">Looking for a Carrier<br>You Can Count On?</h2>
+        <p class="section-sub">We're a small operation — and that's a good thing. When you book with us, you know exactly who's hauling your freight.</p>
+        <ul class="check-list">
+          <li><span class="chk">&#x2713;</span> Reefer capacity — refrigerated freight is all we do</li>
+          <li><span class="chk">&#x2713;</span> Southeast &amp; eastern U.S. lanes (OH, Carolinas, FL, TX &amp; more)</li>
+          <li><span class="chk">&#x2713;</span> Well-maintained, DOT compliant fleet — newer &amp; classic trucks</li>
+          <li><span class="chk">&#x2713;</span> Experienced company drivers — not a revolving door</li>
+          <li><span class="chk">&#x2713;</span> Call us and talk to a real person — every time</li>
+          <li><span class="chk">&#x2713;</span> Small carrier reliability with a family business work ethic</li>
+        </ul>
+      </div>
+      <div class="dark-cta">
+        <h3>Let's Talk Freight</h3>
+        <p>We're not hard to reach and we don't waste your time. Give us a call to talk about capacity, lanes, and what we can do for you.</p>
+        <a href="tel:5672031932" class="btn-large" style="margin-bottom:.85rem">&#x260E; Call (567) 203-1932</a>
+        <a href="mailto:rtobias@frontier.com" class="btn-large" style="background:rgba(255,255,255,.1);box-shadow:none;border:1px solid rgba(255,255,255,.2)">&#x2709;&#xFE0F; Send Us an Email</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section bg-white" id="drivers">
+  <div class="container">
+    <div class="section-label">Now Hiring — CDL-A Drivers</div>
+    <h2 class="section-title">Drive With Us.<br>Get Paid Well. Go Home Happy.</h2>
+    <p class="section-sub">We're small and family-owned — and we treat our drivers that way. You'll know who you work for, the phone gets answered, and the miles are there when you want to run.</p>
+    <div class="grid-3">
+      <div class="card"><div class="card-icon">&#x1F4B0;</div><h3>Strong Earning Potential</h3><p>Drivers who run hard regularly gross $80,000 or more per year. The work is there — you just have to want it.</p></div>
+      <div class="card"><div class="card-icon">&#x1F69A;</div><h3>Good Equipment</h3><p>You'll drive a well-kept truck — newer or classic, Freightliner or Kenworth — pulling a reefer. We keep our trucks maintained — we don't ask you to nurse along a beat-up truck.</p></div>
+      <div class="card"><div class="card-icon">&#x26FD;</div><h3>Fuel Card Provided</h3><p>Company fuel cards so you're not coming out of pocket for fuel. Keep moving without worrying about that part.</p></div>
+      <div class="card"><div class="card-icon">&#x1F4B3;</div><h3>Weekly Pay — Direct Deposit</h3><p>Get paid every week without fail. Direct deposit so your money is in your account and you're not chasing a check.</p></div>
+      <div class="card"><div class="card-icon">&#x1F4DE;</div><h3>Dispatch That Keeps You Moving</h3><p>We don't leave you sitting. Our dispatch works to keep loads lined up so you're not burning time waiting around.</p></div>
+      <div class="card"><div class="card-icon">&#x1F3E0;</div><h3>Family Operation — Real People</h3><p>You're not employee #4,000. You'll know us by name and we'll know you. When something comes up on the road, you can reach us.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="section bg-light" id="requirements">
+  <div class="container">
+    <div class="req-layout">
+      <div>
+        <div class="section-label">What We're Looking For</div>
+        <h2 class="section-title">Driver Requirements</h2>
+        <p class="section-sub">We want safe, dependable drivers who take their job seriously. If that's you, we'd like to talk.</p>
+        <ul class="req-list">
+          <li><span class="chk">&#x2713;</span> Valid CDL-A License</li>
+          <li><span class="chk">&#x2713;</span> At least 1 year of verifiable OTR experience</li>
+          <li><span class="chk">&#x2713;</span> Clean MVR — no serious violations in the past 3 years</li>
+          <li><span class="chk">&#x2713;</span> Must pass DOT physical and pre-employment drug screen</li>
+          <li><span class="chk">&#x2713;</span> Reefer experience is a plus — not required</li>
+          <li><span class="chk">&#x2713;</span> Must be 23 years of age or older</li>
+          <li><span class="chk">&#x2713;</span> Dependable — we count on you and you can count on us</li>
+          <li><span class="chk">&#x2713;</span> Professional attitude and pride in your work</li>
+        </ul>
+      </div>
+      <div>
+        <div class="apply-box">
+          <h3>Ready to Apply?</h3>
+          <p>Quick and straightforward — about 10 minutes online. Once we hear from you, we'll follow up personally within a day or two.</p>
+          <p>Rather talk first? Call us. We're happy to answer questions before you fill anything out.</p>
+          <a href="https://Safety1st.ourdqf.com/Tobias-farms/apply" target="_blank" rel="noopener" class="btn-primary" style="box-shadow:none;justify-content:center;margin-top:.75rem;width:100%">&#x279C; Apply Here</a>
+        </div>
+        <div class="note-box">
+          <strong>&#x26A0;&#xFE0F; Not sure if you qualify?</strong>
+          <p>Call us at (567) 203-1932. We look at the whole picture — we'd rather talk it through than lose a good driver over something we could work out.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section bg-white" id="pay">
+  <div class="container">
+    <div class="section-label">Driver Compensation</div>
+    <h2 class="section-title">What Drivers Actually Earn</h2>
+    <p class="section-sub">We pay a strong percentage based on experience. Drivers who want to run and go after miles are earning real money here — not promises.</p>
+    <div class="pay-grid">
+      <div class="pay-card featured"><div class="pay-amt"><span>$</span>80K<span>+</span></div><div class="pay-unit">Per Year</div><div class="pay-lbl">What Hard-Running Drivers Gross</div></div>
+      <div class="pay-card"><div class="pay-amt"><span>$</span>1,500–<span>$</span>2,500<span>+</span></div><div class="pay-unit">Most Weeks</div><div class="pay-lbl">Typical Weekly Gross Pay</div></div>
+      <div class="pay-card"><div class="pay-amt">&#x25;</div><div class="pay-unit">Pay Structure</div><div class="pay-lbl">Percentage-Based — Scales With Experience</div></div>
+    </div>
+    <div class="extras">
+      <div class="extra"><span class="extra-icon">&#x1F4B3;</span><span class="extra-text">Weekly Direct Deposit</span></div>
+      <div class="extra"><span class="extra-icon">&#x26FD;</span><span class="extra-text">Company Fuel Cards</span></div>
+      <div class="extra"><span class="extra-icon">&#x1F6E3;&#xFE0F;</span><span class="extra-text">Toll Reimbursement</span></div>
+      <div class="extra"><span class="extra-icon">&#x1F3E5;</span><span class="extra-text">Health Benefits Available</span></div>
+      <div class="extra"><span class="extra-icon">&#x1F4DE;</span><span class="extra-text">Dispatch Keeps You Moving</span></div>
+      <div class="extra"><span class="extra-icon">&#x2744;&#xFE0F;</span><span class="extra-text">Reefer Lanes — Southeast Focus</span></div>
+      <div class="extra"><span class="extra-icon">&#x1F4CB;</span><span class="extra-text">Paper Logs or E-Logs</span></div>
+    </div>
+    <p class="disclaimer">* Earnings based on experience and miles driven. Exact pay percentage discussed during hiring.</p>
+  </div>
+</section>
+
+<div class="contact-wrap" id="contact">
+  <div class="contact-layout">
+    <div>
+      <div class="contact-section-label">Get In Touch</div>
+      <h2 class="contact-title">We're Easy<br>to Reach</h2>
+      <p class="contact-sub">Drivers, shippers, brokers — just call or email. You'll get a real person and a straight answer.</p>
+      <div class="contact-item"><div class="contact-icon">&#x1F4DE;</div><div><div class="contact-lbl">Phone</div><a href="tel:5672031932" class="contact-val">(567) 203-1932</a></div></div>
+      <div class="contact-item"><div class="contact-icon">&#x2709;&#xFE0F;</div><div><div class="contact-lbl">Email</div><a href="mailto:rtobias@frontier.com" class="contact-val">rtobias@frontier.com</a></div></div>
+      <div class="contact-item"><div class="contact-icon">&#x1F4CD;</div><div><div class="contact-lbl">Address</div><span class="contact-val">1013 Township Rd. 984<br>Ashland, OH 44805</span></div></div>
+    </div>
+    <div class="cta-box">
+      <h3>Drivers — Apply Here</h3>
+      <p>Takes about 10 minutes. We read every application ourselves and follow up personally. No automated rejections.</p>
+      <a href="https://Safety1st.ourdqf.com/Tobias-farms/apply" target="_blank" rel="noopener" class="btn-large">&#x279C; Apply Here Now</a>
+      <p class="cta-note">Or call us at (567) 203-1932 — happy to talk first.</p>
+    </div>
+  </div>
+</div>
+
+<footer>
+  <p>&copy; 2026 Tobias Farms Transportation &nbsp;|&nbsp; 1013 Township Rd. 984, Ashland, OH 44805 &nbsp;|&nbsp; <a href="tel:5672031932">(567) 203-1932</a></p>
+</footer>
+
+</body>
+</html>
